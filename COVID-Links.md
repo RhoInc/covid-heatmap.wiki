@@ -6,11 +6,13 @@
 - https://www.ft.com/coronavirus-latest
 - https://covid19.healthdata.org/projections 
 - https://www.nytimes.com/interactive/2020/03/27/upshot/coronavirus-new-york-comparison.html
+- http://coronavirusapi.com/
 
 ## Data 
 
 - https://covidtracking.com/
 - https://github.com/nytimes/covid-19-data
+
 
 
 ## Discussion
