@@ -9,6 +9,10 @@
 
 ## Data 
 
+- https://covidtracking.com/
+- https://github.com/nytimes/covid-19-data
+
+
 ## Discussion
 - https://twitter.com/jburnmurdoch/status/1244380095164420101?s=20 - against per capita adjustment
 
