@@ -1,0 +1,17 @@
+# COVID Links 
+
+## Graphics
+
+- https://www.nytimes.com/interactive/2020/03/21/upshot/coronavirus-deaths-by-country.html
+- https://www.ft.com/coronavirus-latest
+- https://covid19.healthdata.org/projections 
+- https://www.nytimes.com/interactive/2020/03/27/upshot/coronavirus-new-york-comparison.html
+
+## Data 
+
+## Discussion
+- https://twitter.com/jburnmurdoch/status/1244380095164420101?s=20 - against per capita adjustment
+
+## Unsorted
+- 
+
