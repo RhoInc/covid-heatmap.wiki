@@ -7,6 +7,7 @@
 - https://covid19.healthdata.org/projections 
 - https://www.nytimes.com/interactive/2020/03/27/upshot/coronavirus-new-york-comparison.html
 - https://schnerd.github.io/us-covid-dashboard/?field=newDeaths&log=0&time=1mo&per100k=0&consistentY=1
+- https://healthweather.us/?mode=Atypical
 
 ## Data 
 
